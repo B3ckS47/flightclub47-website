@@ -1,0 +1,57 @@
+{
+  "_hinweis": "Nur aktive Mitglieder. Foto = Dateiname in assets/img/team/ (leer = Platzhalter). Reihenfolge egal, sortiert wird nach Nachname.",
+  "mitglieder": [
+    {
+      "name": "Thomas Barczewski",
+      "foto": ""
+    },
+    {
+      "name": "Sebastian Beckmann",
+      "foto": ""
+    },
+    {
+      "name": "Luca Bender",
+      "foto": "luca.jpg"
+    },
+    {
+      "name": "Johannes Ernst Brors",
+      "foto": "hannes.jpg"
+    },
+    {
+      "name": "Jolie Commandeur",
+      "foto": "jolie.jpg"
+    },
+    {
+      "name": "Maurice Graap",
+      "foto": "maurice.jpg"
+    },
+    {
+      "name": "Manuel Juhas",
+      "foto": "manu.jpg"
+    },
+    {
+      "name": "Jorel Kalman",
+      "foto": "jorel.jpg"
+    },
+    {
+      "name": "Lucas Kehnen",
+      "foto": "lu.jpg"
+    },
+    {
+      "name": "Jan-Lukas Schlemmer",
+      "foto": "jan.jpg"
+    },
+    {
+      "name": "Sebastian Simsek",
+      "foto": "basti.jpg"
+    },
+    {
+      "name": "Frank Warmsbach",
+      "foto": "frank.jpg"
+    },
+    {
+      "name": "Marius Gernot Zyren",
+      "foto": ""
+    }
+  ]
+}

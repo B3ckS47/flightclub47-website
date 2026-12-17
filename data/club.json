@@ -1,0 +1,43 @@
+{
+  "_hinweis": "Felder mit null werden auf der Seite gelb als 'fehlt noch' markiert und beim Build als Warnung gemeldet.",
+  "name": "DC Flight Club 47",
+  "kurzname": "Flight Club 47",
+  "domain": "https://flightclub47.de",
+  "gruendungsjahr": 2025,
+  "email": null,
+  "spielstaette": {
+    "name": "Werner´s GSG Treff",
+    "strasse": "Großenbaumer Allee 201",
+    "plz": "47249",
+    "ort": "Duisburg",
+    "stadtteil": "Großenbaum"
+  },
+  "training": {
+    "tag": "Mittwoch",
+    "uhrzeit": "18:00 bis 22:00 Uhr"
+  },
+  "heimspiele": "Samstags, 19:00 Uhr",
+  "boards": "3",
+  "liga": "Kreisliga 08",
+  "saison": "2026/27",
+  "verband": "Nordrhein-Westfälischer Dartverband (NWDV)",
+  "threek_team_id": 178520,
+  "app_url": "https://b3cks47.github.io/fightclub-dart-tracker/",
+  "impressum": {
+    "vereinsanschrift": "Füssener Straße 15, 47249 Duisburg",
+    "vertreten_durch": "Jan-Lukas Schlemmer (1. Kapitän) und Manuel Juhas (2. Kapitän)",
+    "registergericht": null,
+    "registernummer": null,
+    "telefon": null,
+    "verantwortlich": "Sebastian Beckmann, Füssener Straße 15, 47249 Duisburg"
+  },
+  "gruendungsdatum": "2025-08-20",
+  "sponsoren": [
+    {
+      "name": "Werner´s GSG Treff",
+      "zusatz": "Spielstätte und Trikotsponsor",
+      "logo": ""
+    }
+  ],
+  "sponsor_platzhalter": 3
+}
