@@ -1,0 +1,45 @@
+name: Website bauen und veröffentlichen
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+  schedule:
+    # täglich 06:17 Uhr (UTC), samstags und sonntags zusätzlich abends nach den Spieltagen
+    - cron: '17 6 * * *'
+    - cron: '43 22 * * 6'
+    - cron: '43 11 * * 0'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Seite bauen
+        run: python build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
